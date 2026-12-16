@@ -97,3 +97,4 @@ src/
 ## Why not Expo Router?
 
 The brief asked for React Navigation, so routes are declared in `src/navigation/RootNavigator.tsx`. All dependencies run in **Expo Go**, so no development build is needed.
+# react-native-machine-coding-practice
